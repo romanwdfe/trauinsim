@@ -1,1 +1,57 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Train Simulator 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="loading">
+    <h1>TRAIN SIMULATOR 3D</h1>
+    <p>Die Strecke wird vorbereitet...</p>
+    <div class="loader"></div>
+  </div>
+
+  <div id="hud">
+    <div class="brand">TRAIN SIMULATOR <span>3D</span></div>
+
+    <div class="route">
+      <small>STRECKE</small>
+      <strong>Zwickau → Leipzig Hbf</strong>
+      <small id="station">Zwickau Hbf</small>
+    </div>
+
+    <div class="speed">
+      <small>GESCHWINDIGKEIT</small>
+      <strong><span id="speed">0</span> <small>km/h</small></strong>
+    </div>
+
+    <div class="status">
+      <span id="direction">FAHRBEREIT</span>
+      <span id="camera">FÜHRERSTAND</span>
+    </div>
+
+    <div class="controls">
+      <button id="outside">Außenkamera [C]</button>
+      <button id="inside">Führerstand [V]</button>
+      <button id="reset">Zurücksetzen [R]</button>
+    </div>
+
+    <div class="help">
+      W / S – Beschleunigen / Bremsen<br>
+      A / D – Blick drehen<br>
+      C – Außenkamera | V – Führerstand<br>
+      R – Zug zurücksetzen
+    </div>
+  </div>
+
+  <div id="crosshair">+</div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
+
